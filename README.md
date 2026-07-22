@@ -1,6 +1,13 @@
 # Power BI Practical Report 1 
 ## superstore-sales-dashboard
 
+### Student Details
+
+- Name: Tej Patel
+- Project: Practical Report 1 (PR 1)
+- video: https://drive.google.com/file/d/1ha5ky_p639HNiFV891_EVnnwEI0NVmQs/view?usp=sharing
+
+
 ### Project Overview
 This project is an interactive Power BI Sales Dashboard built using the Sample Superstore Sales Dataset.
 It includes KPI Cards, bar charts, slicers, filters, cross-filtering, and an Order Details report page to analyze sales performance across categories and regions.
@@ -100,7 +107,3 @@ Displays detailed order information.
 
 
 ---
-### Author
-
-- Name: Tej Patel
-- Project: Practical Report 1 (PR 1) 
