@@ -5,7 +5,7 @@
 
 - Name: Tej Patel
 - Project: Practical Report 1 (PR 1)
-- video: https://drive.google.com/file/d/1ha5ky_p639HNiFV891_EVnnwEI0NVmQs/view?usp=sharing
+- video: https://drive.google.com/file/d/1Fow3jizn84BTVhhuyLNEaNW284ogrRUB/view?usp=sharing
 
 
 ### Project Overview
